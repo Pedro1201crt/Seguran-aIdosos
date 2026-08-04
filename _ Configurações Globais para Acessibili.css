@@ -1,0 +1,123 @@
+/* Configurações Globais para Acessibilidade */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /* Contraste alto: fundo claro e texto bem escuro */
+    background-color: #F4F6F9;
+    color: #1A1A1A;
+    /* Tamanho base de fonte maior para facilitar a leitura */
+    font-size: 20px;
+    line-height: 1.6;
+    padding: 15px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #004085;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.cabecalho h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    font-size: 22px;
+}
+
+/* Container do Conteúdo */
+.conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cartões com as Dicas */
+.cartao {
+    background-color: #FFFFFF;
+    /* Borda espessa para marcar bem o limite visual */
+    border: 3px solid #004085;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.icone {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.cartao h2 {
+    color: #004085;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.cartao p {
+    font-size: 20px;
+}
+
+/* Destaques de Texto */
+strong {
+    color: #C82333; /* Vermelho destacado para avisos importantes */
+}
+
+/* Área de Ajuda e Botões Largos */
+.area-ajuda {
+    background-color: #FFF3CD;
+    border: 3px solid #FFEEBA;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.area-ajuda h2 {
+    color: #856404;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.area-ajuda p {
+    margin-bottom: 20px;
+}
+
+/* Botão grande e fácil de clicar no celular ou computador */
+.botao-emergencia {
+    display: inline-block;
+    background-color: #C82333;
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 20px 30px;
+    border-radius: 10px;
+    /* Borda visual clara de foco/clique */
+    border: 2px solid #8B0000;
+}
+
+/* Efeito ao passar o mouse ou focar no botão */
+.botao-emergencia:hover,
+.botao-emergencia:focus {
+    background-color: #BD2130;
+    outline: 4px solid #FFC107;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 18px;
+    color: #555555;
+}
